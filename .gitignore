@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Output files
+output/screenshots/*.png
+output/data/*.json
+!output/screenshots/.gitkeep
+!output/data/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# uv
+uv.lock
